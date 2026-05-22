@@ -1,0 +1,6 @@
+services:
+  hospitalmanagementsystem:
+    image: hospitalmanagementsystem
+    build:
+      context: .
+      dockerfile: ./Dockerfile
